@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Water Log</title>
+<style>
+body{font-family:Arial;background:#e0f2fe;padding:30px}
+main{max-width:420px;margin:auto;background:white;padding:25px;border-radius:12px;text-align:center}
+input,button{padding:12px;margin:8px;width:90%;box-sizing:border-box}
+button{background:#0284c7;color:white;border:0;border-radius:5px;cursor:pointer}
+#total{font-size:28px;color:#0369a1}
+</style>
+</head>
+<body>
+<main>
+<h1>Daily Water Log</h1>
+<p>Record your daily water intake.</p>
+<input id="amount" type="number" min="1" placeholder="Amount in ml">
+<button id="add">Add Water</button>
+<h2 id="total">0 ml</h2>
+<ul id="history"></ul>
+<button id="reset">Reset Today</button>
+</main>
+<script>
+const amount=document.getElementById("amount");
+const total=document.getElementById("total");
+const history=document.getElementById("history");
+let entries=JSON.parse(localStorage.getItem("waterEntries")||"[]");
+
+function render(){
+history.innerHTML="";
+const sum=entries.reduce((s,n)=>s+n,0);
+total.textContent=sum+" ml";
+entries.forEach((n,i)=>{
+const li=document.createElement("li");
+li.textContent=n+" ml ";
+const btn=document.createElement("button");
+btn.textContent="Remove";
+btn.onclick=()=>{
+entries.splice(i,1);
+save();
+};
+li.append(btn);
+history.append(li);
+});
+}
+function save(){
+localStorage.setItem("waterEntries",JSON.stringify(entries));
+render();
+}
+document.getElementById("add").onclick=()=>{
+const n=Number(amount.value);
+if(amount.value===""||!Number.isFinite(n)||n<=0)return;
+entries.push(n);
+amount.value="";
+save();
+};
+document.getElementById("reset").onclick=()=>{
+entries=[];
+save();
+};
+render();
+</script>
+</main>
+</body>
+</html>
