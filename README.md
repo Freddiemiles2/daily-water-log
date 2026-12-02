@@ -1,1 +1,12 @@
-# daily-water-log
+# Daily Water Log
+
+A simple tool for tracking daily water intake.
+
+## Features
+- Record water intake
+- Add water amounts
+- View daily records
+- Track drinking progress
+
+## Purpose
+To help users monitor their daily water consumption.
