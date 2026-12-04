@@ -12,3 +12,5 @@ A simple tool for tracking daily water intake.
 To help users monitor their daily water consumption.
 ## Usage
 Record the amount of water you drink and review your daily intake.
+## Example
+Record 250 ml of water consumed in the morning.
