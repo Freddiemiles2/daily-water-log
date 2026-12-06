@@ -16,3 +16,6 @@ Record the amount of water you drink and review your daily intake.
 Record 250 ml of water consumed in the morning.
 ## Project Goals
 Encourage regular monitoring of daily water intake.
+## Key Benefits
+- Simple intake records
+- Better hydration awareness
