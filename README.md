@@ -19,3 +19,5 @@ Encourage regular monitoring of daily water intake.
 ## Key Benefits
 - Simple intake records
 - Better hydration awareness
+## Future Improvements
+- Add daily water intake goals.
