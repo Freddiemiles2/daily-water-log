@@ -21,3 +21,5 @@ Encourage regular monitoring of daily water intake.
 - Better hydration awareness
 ## Future Improvements
 - Add daily water intake goals.
+## Usage Tips
+Record water intake consistently throughout the day.
