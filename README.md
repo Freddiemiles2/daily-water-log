@@ -23,3 +23,5 @@ Encourage regular monitoring of daily water intake.
 - Add daily water intake goals.
 ## Usage Tips
 Record water intake consistently throughout the day.
+## Testing Checklist
+- [ ] Verify daily water intake totals.
